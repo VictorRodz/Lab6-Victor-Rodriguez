@@ -1,6 +1,6 @@
-import { createTask } from "./modules/task.js";
-import { saveTasks, getTasks } from "./modules/storage.js";
-import { renderTasks, updateCounter } from "./modules/ui.js";
+import { createTask } from "./task.js";
+import { saveTasks, getTasks } from "./storage.js";
+import { renderTasks, updateCounter } from "./ui.js";
 // DOM
 const input = document.querySelector("#taskInput");
 const button = document.querySelector("#addBtn");
